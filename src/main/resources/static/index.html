@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dijkstra Path Visualizer</title>
+  <style>
+    #grid {
+      display: grid;
+      grid-template-columns: repeat(20, 25px);
+      gap: 2px;
+      margin: 20px auto;
+      width: max-content;
+    }
+    .cell {
+      width: 25px;
+      height: 25px;
+      background: #eee;
+      border: 1px solid #ccc;
+      cursor: pointer;
+    }
+    .start { background: green; }
+    .end { background: red; }
+    .wall { background: black; }
+    .path { background: yellow; }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Dijkstra Path Visualizer</h2>
+  <div id="grid"></div>
+  <div style="text-align:center;margin-top:20px;">
+    <button id="runBtn">Find Path</button>
+  </div>
+  <pre id="output" style="text-align:center;margin-top:20px;"></pre>
+  <script src="script.js"></script>
+</body>
+</html>

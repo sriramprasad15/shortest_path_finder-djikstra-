@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; }
+h1 { margin-bottom: 16px; }
+button { padding: 10px 16px; cursor: pointer; }
+pre { background: #f5f5f5; padding: 12px; border-radius: 8px; margin-top: 16px; white-space: pre-wrap; }
